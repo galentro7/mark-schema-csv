@@ -1,0 +1,1 @@
+Infers field schemas from bookmark sync NDJSON additions in git diff stdin and saves a sorted CSV report via an atomic temp write.
